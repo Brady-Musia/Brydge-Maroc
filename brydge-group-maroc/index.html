@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Brydge Group au Maroc | Cybersécurité, IA et intelligence économique à Casablanca</title>
-<meta name="description" content="Depuis Casablanca, Brydge Group développe au Maroc son projet en cybersécurité, intelligence artificielle et intelligence économique : conseil, solutions, formations, cursus Estudech et incubation avec FactoryD.">
+<meta name="description" content="Depuis Casablanca, Brydge Group accompagne les entreprises et les institutions marocaines : conseil, déploiement de solutions et formation des équipes en cybersécurité, en intelligence artificielle et en intelligence économique.">
 <link rel="icon" href="../images/a-mettre-sur-wordpress/favicon-brydge.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -2188,6 +2188,25 @@
   /* les trois sous-rubriques du conseil : l'intitulé sur sa propre ligne */
   .maison .offre-points b { display: block; margin-bottom: 2px; }
   .maison .projet-texte p.p-suite { margin-top: 12px; }
+
+  /* ===== Version 2 : nouvel ordre et nouvelles sections ===== */
+  .maison .reseau-arc { margin-top: clamp(30px, 4vw, 48px); }
+  #reseau, #faq { scroll-margin-top: calc(var(--hdr) - 1px); }
+  .maison #casablanca { position: relative !important; top: auto !important; transform: none !important; }
+  .maison #casablanca::after { display: none; }
+  .hero-implant { margin-top: 12px; max-width: 440px; font-size: .95rem; font-weight: 700; color: var(--navy, #192360); }
+  .maison .kin-points { margin-top: 22px; }
+  .maison .kin-points li { font-size: 1.02rem; line-height: 1.65; color: #4a5062; }
+  .maison .kin-points li b { display: inline; margin: 0; color: #131a3a; }
+  .maison .kin-lien { display: inline-flex; margin-top: 26px; }
+  .maison .faq-liste { max-width: 860px; margin: clamp(28px, 4vw, 44px) auto 0; display: grid; gap: 12px; }
+  .maison .faq-item { background: var(--lav-100, #f4f0fc); border-radius: 16px; padding: 0 24px; }
+  .maison .faq-item summary { list-style: none; cursor: pointer; position: relative; padding: 20px 40px 20px 0; font-weight: 700; font-size: 1.05rem; color: #131a3a; }
+  .maison .faq-item summary::-webkit-details-marker { display: none; }
+  .maison .faq-item summary::after { content: "+"; position: absolute; right: 0; top: 50%; transform: translateY(-50%); font-size: 1.6rem; font-weight: 500; color: var(--violet); transition: transform .25s; }
+  .maison .faq-item[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+  .maison .faq-item p { padding: 0 0 22px; font-size: 1rem; line-height: 1.7; color: #4a5062; }
+  .maison .reseau-fin { max-width: 760px; margin: clamp(28px, 4vw, 40px) auto 0; text-align: center; font-weight: 700; font-size: 1.04rem; line-height: 1.7; color: var(--navy, #192360); }
 </style>
 </head>
 <body>
@@ -2203,9 +2222,9 @@
     </a>
     <nav class="menu" id="menu" aria-label="Navigation principale">
       <a href="#groupe">Qui sommes-nous</a>
-      <a href="#casablanca">Pourquoi Casablanca&#8239;?</a>
       <a href="#offres">Nos offres</a>
-      <a class="groupe-nav" href="https://brydge-group.com/" target="_blank" rel="noopener">Le groupe <span aria-hidden="true">↗</span><span class="sr"> (s'ouvre dans un nouvel onglet)</span></a>
+      <a href="#reseau">Le groupe</a>
+      <a href="#faq">Questions fréquentes</a>
       <a href="#contact" class="contact-menu">Contact</a>
     </nav>
     <a class="btn cta" href="#contact">Contact</a>
@@ -2225,10 +2244,11 @@
   <div class="grille">
     <div class="hero-texte">
       <h1 data-reveal>Brydge Group <em>au Maroc</em></h1>
-      <p class="hero-intro" data-reveal style="--d:80ms">Depuis Casablanca, Brydge Group développe au Maroc son projet dans trois domaines&#8239;: la cybersécurité, l'intelligence artificielle et l'intelligence économique. Nous voulons rapprocher celles et ceux qui enseignent ces disciplines, les organisations qui en ont besoin et les entrepreneurs qui en font de nouveaux produits ou services.</p>
+      <p class="hero-intro" data-reveal style="--d:80ms">Basé à Casablanca, Brydge Group est le partenaire des entreprises et des institutions marocaines en cybersécurité, en intelligence artificielle et en intelligence économique. Nous les éclairons dans leurs décisions, déployons des solutions adaptées à leur fonctionnement et formons leurs collaborateurs.</p>
+      <p class="hero-implant" data-reveal style="--d:110ms">Brydge Group Maroc s'inscrit dans un réseau présent sur trois continents&#8239;: l'Europe, l'Afrique et l'Amérique du Nord.</p>
       <div class="btn-row" data-reveal style="--d:140ms">
-        <a class="btn btn-navy" href="#offres">Découvrir nos prestations et formations</a>
-        <a class="btn btn-line" href="#casablanca">Pourquoi Casablanca&#8239;?</a>
+        <a class="btn btn-navy" href="#offres">Explorer nos offres</a>
+        <a class="btn btn-line" href="#contact">Échanger avec nous</a>
       </div>
     </div>
     <!-- la personne en très grand, les trois traits des entités sous elle -->
@@ -2245,83 +2265,53 @@
 
 <div class="maison">
 
-<!-- ===================== QUI SOMMES-NOUS : PRÉSENTATION DE BRYDGE GROUP ===================== -->
+<!-- ===================== QUI SOMMES-NOUS : BRYDGE GROUP MAROC ===================== -->
 <section class="band-white on-light cdc" id="groupe">
   <div class="shell">
     <div class="pres-tete">
       <div>
         <span class="eyebrow" data-reveal><span class="tri"></span>Qui sommes-nous</span>
         <h2 class="sec-title" data-draw>
-        <span class="w" style="--wd:0ms">Un</span>
-        <span class="w" style="--wd:45ms">groupe,</span>
-        <span class="w" style="--wd:90ms">trois</span>
-        <span class="w" style="--wd:135ms">métiers</span>
-        <span class="w" style="--wd:180ms">pour</span>
-        <span class="w" style="--wd:225ms">transmettre,</span>
-        <span class="w" style="--wd:270ms">protéger</span>
-        <span class="w" style="--wd:315ms">et</span>
-        <span class="w" style="--wd:360ms">créer</span>
+        <span class="w" style="--wd:0ms">Brydge</span>
+        <span class="w" style="--wd:45ms">Group</span>
+        <span class="w" style="--wd:90ms">au</span>
+        <span class="w" style="--wd:135ms">Maroc&#8239;:</span>
+        <span class="w" style="--wd:180ms">expertise,</span>
+        <span class="w" style="--wd:225ms">solutions,</span>
+        <span class="w" style="--wd:270ms">formations</span>
         </h2>
       </div>
       <div class="pres-txt">
-        <p data-reveal style="--d:100ms">Brydge Group rassemble trois entités sous une gouvernance commune&#8239;: une école supérieure, une société spécialisée en cybersécurité et un incubateur. Toutes trois répondent à une même question&#8239;: comment aider les personnes et les organisations à tirer parti des technologies qui transforment leurs métiers&#8239;?</p>
+        <p data-reveal style="--d:100ms">Brydge Group Maroc est la présence de Brydge Group dans le Royaume. Depuis Casablanca, nous apportons notre expertise aux organisations, déployons les solutions qui leur conviennent et formons leurs collaborateurs.</p>
         <p data-reveal style="--d:140ms">Chaque entité nourrit les deux autres. Les situations rencontrées chez les clients inspirent les enseignements, les diplômés apportent leurs compétences aux organisations, et les idées nées sur le terrain peuvent devenir des entreprises.</p>
         <p class="fort" data-reveal style="--d:180ms">Depuis Casablanca, Brydge Group Maroc met ce fonctionnement au service des entreprises, des professionnels et des porteurs de projets du Royaume.</p>
       </div>
     </div>
     <div class="eco eco-arc" id="eco-arc">
       <article class="eco-carte">
-        <span class="logo-ent"><img src="../images/a-mettre-sur-wordpress/logo-estudech.webp" alt="" width="360" height="360" loading="lazy"></span>
-        <span class="role">Transmettre</span>
-        <h3>Estudech</h3>
-        <p>L'école supérieure du groupe. Ses parcours partent des besoins réels des organisations et alternent apports théoriques, cas pratiques et exercices proches du terrain.</p>
+        <span class="role">Analyser</span>
+        <h3>Conseil et prestations</h3>
+        <p>Un regard expert pour éclairer vos choix en cybersécurité, en intelligence artificielle et en intelligence économique.</p>
       </article>
       <article class="eco-carte">
-        <span class="logo-ent"><img src="../images/a-mettre-sur-wordpress/logo-sicare.webp" alt="" width="360" height="360" loading="lazy"></span>
-        <span class="role">Protéger</span>
-        <h3>SICARE</h3>
-        <p>L'expertise cyber du groupe. Analyse des risques, sécurisation des systèmes, préparation aux crises et montée en compétences des équipes.</p>
+        <span class="role">Déployer</span>
+        <h3>Solutions et intégration</h3>
+        <p>Des outils retenus selon vos usages et votre environnement, puis validés sur un premier périmètre.</p>
       </article>
       <article class="eco-carte">
-        <span class="logo-ent"><img src="../images/a-mettre-sur-wordpress/logo-factoryd.webp" alt="" width="360" height="360" loading="lazy"></span>
-        <span class="role">Créer</span>
-        <h3>FactoryD</h3>
-        <p>L'incubateur du groupe. Il aide à éprouver une idée, à lui donner forme et à bâtir une entreprise durable. Ouverture prévue en janvier 2027.</p>
+        <span class="role">Faire grandir</span>
+        <h3>Formations professionnelles</h3>
+        <p>Des parcours conçus à partir des situations concrètes auxquelles vos équipes font face.</p>
       </article>
     </div>
     <div class="entites-fin" data-reveal>
-      <p>À Casablanca, ces trois métiers travaillent ensemble pour les acteurs économiques et académiques marocains.</p>
+      <p>À Casablanca, un même interlocuteur pour ces trois métiers&#8239;: Brydge Group Maroc.</p>
       <a class="btn btn-navy" href="https://brydge-group.com/" target="_blank" rel="noopener">Découvrir Brydge Group <span aria-hidden="true">↗</span><span class="sr"> (s'ouvre dans un nouvel onglet)</span></a>
     </div>
   </div>
 </section>
 
-<!-- ===================== POURQUOI CASABLANCA ? ===================== -->
-<section class="band-white on-light cdc" id="casablanca">
-  <div class="shell">
-    <!-- le titre et le texte à gauche, la photo à droite, de la même hauteur que le texte -->
-    <div class="impl-tete ville-tete">
-      <div class="impl-txt">
-        <div class="impl-titre">
-          <span class="eyebrow" data-reveal><span class="tri"></span>Brydge Group au Maroc</span>
-          <h2 class="sec-title" data-draw>
-            <span class="w" style="--wd:0ms">Pourquoi</span>
-            <span class="w" style="--wd:45ms">Casablanca&#8239;?</span>
-          </h2>
-        </div>
-        <p data-reveal style="--d:120ms">Nous avons choisi le Maroc avec une ambition simple&#8239;: y former des professionnels, y accompagner des entreprises et permettre à des projets nés sur place de grandir. Cette ambition s'inscrit aussi dans notre développement international. Un professionnel marocain peut transmettre son expertise à des étudiants dans plusieurs pays. Une entreprise née au Maroc peut, lorsqu'elle est prête à se développer à l'international, s'appuyer sur le réseau du groupe pour rencontrer des clients et des partenaires sur les marchés qu'elle souhaite aborder.</p>
-        <p data-reveal style="--d:160ms">Casablanca réunit des entreprises, des établissements d'enseignement supérieur, des acteurs financiers et des entrepreneurs du numérique. Cette proximité a compté dans notre choix. Elle permet d'envisager des échanges très concrets&#8239;: associer des employeurs à la conception d'un cursus, faire intervenir des professionnels auprès des étudiants ou permettre à un entrepreneur de confronter son prototype aux exigences d'un premier client.</p>
-        <p class="fort" data-reveal style="--d:200ms">C'est ce travail de proximité que nous voulons engager à Casablanca, avec les acteurs marocains.</p>
-      </div>
-      <!-- PHOTO PROVISOIRE : à remplacer par une photographie de Casablanca identifiable et autorisée -->
-      <figure class="ville-photo" data-reveal>
-        <img src="../images/a-mettre-sur-wordpress/voie-4.webp" alt="Des professionnels échangent autour d'un ordinateur lors d'une séance de travail" width="1000" height="750" loading="lazy">
-      </figure>
-    </div>
-  </div>
-</section>
-
-<!-- ===================== NOS OFFRES : CINQ RUBRIQUES AU MÊME NIVEAU ===================== -->
+<!-- ===================== NOS OFFRES : TROIS RUBRIQUES AU LANCEMENT ===================== -->
 <section class="on-light cdc offres-index" id="offres">
   <!-- couleurs des cartes des entités : SICARE #7fd3ea (conseil, formations), bleu navy Brydge #192360 (solutions), Estudech #c9a9f2 (cursus), FactoryD #61d99b (incubation) -->
   <!-- les cinq offres en grande liste : au survol la ligne se colore et une photo suit la souris,
@@ -2369,7 +2359,8 @@
           <div class="pb-texte"><p>Une équipe de direction peut vouloir s'exercer à décider pendant une crise cyber. Un service métier peut chercher à utiliser l'IA sur ses propres tâches et à vérifier les réponses obtenues. Une équipe chargée du développement peut apprendre à rechercher, recouper et exploiter des informations avant d'aborder un nouveau marché. Présentez-nous les situations auxquelles vos collaborateurs sont confrontés pour identifier la formation adaptée.</p><a class="pr-cta" href="?objet=formation#contact" data-objet="formation"><span>Former mon équipe</span><span class="pr-fl" aria-hidden="true">→</span></a></div>
         </div></div>
       </li>
-      <li class="pb-ligne" id="cursus" style="--c:#c9a9f2" data-img="../images/a-mettre-sur-wordpress/part-academique.jpg">
+      <!-- OFFRE HORS PÉRIMÈTRE AU LANCEMENT (à réactiver plus tard)
+      <li class="pb-ligne" id="cursus" style="- -c:#c9a9f2" data-img="../images/a-mettre-sur-wordpress/part-academique.jpg">
         <button class="pb-tete" type="button" aria-expanded="false" aria-controls="cursus-detail">
           <span class="pb-titre"><span class="pb-titre-in">Cursus en technologies stratégiques</span></span>
           <span class="pb-plus" aria-hidden="true"></span>
@@ -2379,27 +2370,30 @@
           <div class="pb-texte"><p>Avec Estudech, Brydge Group porte un projet d'enseignement supérieur qui réunit cybersécurité, IA et data, et intelligence économique. Ces disciplines se rejoignent autour de questions concrètes&#8239;: comment évaluer la fiabilité d'une information produite par une IA&#8239;? Quelles données une organisation doit-elle protéger en priorité&#8239;? Comment une campagne d'influence peut-elle peser sur ses décisions&#8239;?</p><p>Parmi les premiers parcours en préparation figurent les MBA Cyber Tech et Cyber GRC. Pour chaque cursus proposé, demandez son programme, son calendrier et les modalités pour le suivre depuis le Maroc.</p><a class="pr-cta" href="?objet=cursus#contact" data-objet="cursus"><span>Se renseigner sur les cursus Estudech</span><span class="pr-fl" aria-hidden="true">→</span></a></div>
         </div></div>
       </li>
-      <li class="pb-ligne" id="incubation" style="--c:#61d99b" data-img="../images/a-mettre-sur-wordpress/innovation.jpg">
+      -->
+      <!-- OFFRE HORS PÉRIMÈTRE AU LANCEMENT (à réactiver plus tard)
+      <li class="pb-ligne" id="incubation" style="- -c:#61d99b" data-img="../images/a-mettre-sur-wordpress/innovation.jpg">
         <button class="pb-tete" type="button" aria-expanded="false" aria-controls="incubation-detail">
           <span class="pb-titre"><span class="pb-titre-in">Entrepreneuriat et incubation</span></span>
           <span class="pb-plus" aria-hidden="true"></span>
         </button>
         <div class="pb-detail" id="incubation-detail"><div class="pb-detail-in">
           <img class="pb-photo" src="../images/a-mettre-sur-wordpress/innovation.jpg" alt="Une jeune équipe d’entrepreneurs travaille sur son prototype" loading="lazy">
-          <div class="pb-texte"><p>Vous développez au Maroc un outil de veille, une application métier fondée sur l'IA, une solution de sécurité ou un autre projet technologique&#8239;? Avec FactoryD, dont le lancement est prévu en janvier 2027, Brydge Group prépare un accompagnement ouvert aux entrepreneurs comme aux étudiants. L'objectif est de vous aider à rencontrer de futurs utilisateurs, à tester une première version avec les moyens disponibles et à mobiliser les expertises nécessaires. Lorsqu'un projet est prêt, le réseau commercial du groupe peut contribuer à son développement au Maroc et à l'international.</p><a class="pr-cta" href="?objet=incubation#contact" data-objet="incubation"><span>Échanger sur un projet d'incubation</span><span class="pr-fl" aria-hidden="true">→</span></a></div>
+          <div class="pb-texte"><p>Vous développez au Maroc un outil de veille, une application métier fondée sur l'IA, une solution de sécurité ou un autre projet technologique&#8239;? Avec FactoryD, Brydge Group propose un accompagnement ouvert aux entrepreneurs comme aux étudiants. L'objectif est de vous aider à rencontrer de futurs utilisateurs, à tester une première version avec les moyens disponibles et à mobiliser les expertises nécessaires. Lorsqu'un projet est prêt, le réseau commercial du groupe peut contribuer à son développement au Maroc et à l'international.</p><a class="pr-cta" href="?objet=incubation#contact" data-objet="incubation"><span>Échanger sur un projet d'incubation</span><span class="pr-fl" aria-hidden="true">→</span></a></div>
         </div></div>
       </li>
+      -->
     </ol>
   </div>
   <div class="pb-curseur" aria-hidden="true"><img alt=""></div>
 </section>
 
-<!-- ===================== CE QUE NOS TROIS MÉTIERS PEUVENT APPORTER À UN MÊME PROJET ===================== -->
+<!-- ===================== TROIS EXPERTISES AU SERVICE D'UN MÊME PROJET ===================== -->
 <section class="band-white on-light cdc" id="metiers">
   <div class="shell">
     <div class="loop-head">
       <span class="eyebrow" data-reveal><span class="tri"></span>Le modèle Brydge Group</span>
-      <h2 class="sec-title" data-reveal style="--d:80ms">Ce que nos trois métiers peuvent apporter à un même projet</h2>
+      <h2 class="sec-title" data-reveal style="--d:80ms">Trois expertises au service d'un même projet</h2>
       <p class="terrain-intro" data-reveal style="--d:120ms">Prenons le cas d'une entreprise marocaine qui prépare son entrée sur un nouveau marché.</p>
     </div>
 
@@ -2427,7 +2421,7 @@
 
     <!-- appel à l'action -->
     <div class="terrain-cta" data-reveal>
-      <p>C'est autour de situations de ce type que nous voulons faire travailler ensemble les métiers de Brydge Group. Une entreprise peut solliciter une expertise en cybersécurité auprès de SICARE. Avec son accord, une question issue du terrain peut aussi devenir un cas pédagogique pour les étudiants d'Estudech. Et si un entrepreneur identifie un besoin partagé par plusieurs entreprises, le projet d'incubation porté par FactoryD peut lui offrir un cadre pour tester son idée auprès de futurs utilisateurs.</p>
+      <p>C'est autour de situations de ce type que Brydge Group Maroc fait travailler ensemble ses trois métiers&#8239;: le conseil pour éclairer la décision, les solutions pour outiller les équipes, la formation pour qu'elles gagnent en autonomie. Avec votre accord, une question rencontrée sur le terrain peut aussi nourrir les cas pratiques que nous utilisons en formation.</p>
       <div class="btn-row">
         <a class="btn btn-navy" href="https://brydge-group.com/notre-modele/" target="_blank" rel="noopener">Découvrir le modèle Brydge Group <span aria-hidden="true">↗</span><span class="sr"> (s'ouvre dans un nouvel onglet)</span></a>
       </div>
@@ -2435,6 +2429,138 @@
 
   </div>
 </section>
+
+
+<!-- ===================== UN GROUPE INTERNATIONAL DERRIÈRE VOUS ===================== -->
+<section class="band-lav on-light cdc" id="reseau">
+  <div class="shell">
+    <div class="loop-head">
+      <span class="eyebrow" data-reveal><span class="tri"></span>Le groupe</span>
+      <h2 class="sec-title" data-draw>
+        <span class="w" style="--wd:0ms">Un</span>
+        <span class="w" style="--wd:45ms">savoir-faire</span>
+        <span class="w" style="--wd:90ms">né</span>
+        <span class="w" style="--wd:135ms">en</span>
+        <span class="w" style="--wd:180ms">France</span>
+      </h2>
+      <p class="terrain-intro" data-reveal style="--d:120ms">Brydge Group Maroc s'appuie sur les méthodes, l'expérience et le réseau développés par Brydge Group en France. C'est lui qui réalise vos missions au Maroc.</p>
+    </div>
+    <div class="eco eco-arc reseau-arc" id="eco-arc-2">
+      <article class="eco-carte">
+        <span class="logo-ent"><img src="../images/a-mettre-sur-wordpress/logo-estudech.webp" alt="" width="360" height="360" loading="lazy"></span>
+        <h3>Estudech</h3>
+        <p>L'école supérieure du groupe, tournée vers les technologies stratégiques&#8239;: cybersécurité, IA et data, intelligence économique.</p>
+      </article>
+      <article class="eco-carte">
+        <span class="logo-ent"><img src="../images/a-mettre-sur-wordpress/logo-sicare.webp" alt="" width="360" height="360" loading="lazy"></span>
+        <h3>SICARE</h3>
+        <p>La société d'expertise cyber du groupe&#8239;: évaluation des risques, sécurisation des systèmes, gestion de crise et formation.</p>
+      </article>
+      <article class="eco-carte">
+        <span class="logo-ent"><img src="../images/a-mettre-sur-wordpress/logo-factoryd.webp" alt="" width="360" height="360" loading="lazy"></span>
+        <h3>FactoryD</h3>
+        <p>L'incubateur du groupe, qui aide les entrepreneurs à éprouver une idée et à la transformer en entreprise durable.</p>
+      </article>
+    </div>
+    <p class="reseau-fin" data-reveal>Au Maroc, Brydge Group Maroc met ce modèle en œuvre et demeure votre unique interlocuteur, de la première discussion jusqu'à la livraison.</p>
+    <div class="entites-fin" data-reveal>
+      <div class="btn-row">
+        <a class="btn btn-navy" href="https://brydge-group.com/" target="_blank" rel="noopener">Visiter le site du groupe <span aria-hidden="true">↗</span><span class="sr"> (s'ouvre dans un nouvel onglet)</span></a>
+        <a class="btn btn-line" href="https://brydge-group.com/notre-modele/" target="_blank" rel="noopener">Notre modèle en détail <span aria-hidden="true">↗</span><span class="sr"> (s'ouvre dans un nouvel onglet)</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== POURQUOI CASABLANCA ? ===================== -->
+<section class="band-white on-light cdc" id="casablanca">
+  <div class="shell">
+    <!-- le titre et le texte à gauche, la photo à droite, de la même hauteur que le texte -->
+    <div class="impl-tete ville-tete">
+      <div class="impl-txt">
+        <div class="impl-titre">
+          <span class="eyebrow" data-reveal><span class="tri"></span>Brydge Group au Maroc</span>
+          <h2 class="sec-title" data-draw>
+            <span class="w" style="--wd:0ms">Pourquoi</span>
+            <span class="w" style="--wd:45ms">Casablanca&#8239;?</span>
+          </h2>
+        </div>
+        <p data-reveal style="--d:120ms">Être installés à Casablanca, c'est pouvoir vous rencontrer facilement et travailler au rythme de vos équipes. Avec Brydge Group Maroc, vous avez la possibilité de&#8239;:</p>
+        <ul class="offre-points kin-points" data-reveal style="--d:160ms">
+          <li><b>Exposer votre besoin</b> à des interlocuteurs qui prennent le temps de comprendre votre contexte.</li>
+          <li><b>Délimiter ensemble la mission</b>&#8239;: ce que vous voulez obtenir, les personnes impliquées et le livrable attendu.</li>
+          <li><b>Réunir les bonnes compétences</b>, en conseil, en déploiement de solutions ou en formation.</li>
+        </ul>
+        <a class="btn btn-navy kin-lien" href="#contact" data-reveal style="--d:200ms">Présenter votre projet</a>
+      </div>
+      <!-- PHOTO PROVISOIRE : à remplacer par une photographie de Casablanca identifiable et autorisée -->
+      <figure class="ville-photo" data-reveal>
+        <img src="../images/a-mettre-sur-wordpress/voie-4.webp" alt="Des professionnels échangent autour d'un ordinateur lors d'une séance de travail" width="1000" height="750" loading="lazy">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== QUESTIONS FRÉQUENTES ===================== -->
+<section class="band-white on-light cdc" id="faq">
+  <div class="shell">
+    <div class="loop-head">
+      <span class="eyebrow" data-reveal><span class="tri"></span>Questions fréquentes</span>
+      <h2 class="sec-title" data-draw>
+        <span class="w" style="--wd:0ms">Les</span>
+        <span class="w" style="--wd:45ms">réponses</span>
+        <span class="w" style="--wd:90ms">à</span>
+        <span class="w" style="--wd:135ms">vos</span>
+        <span class="w" style="--wd:180ms">questions</span>
+      </h2>
+    </div>
+    <div class="faq-liste">
+      <details class="faq-item" data-reveal style="--d:0ms">
+        <summary>Qui intervient au Maroc&#8239;?</summary>
+        <p>Brydge Group Maroc. Un même interlocuteur vous accompagne de la première discussion jusqu'à la fin de la mission ou de la formation.</p>
+      </details>
+      <details class="faq-item" data-reveal style="--d:60ms">
+        <summary>Quel rôle jouent Estudech, SICARE et FactoryD&#8239;?</summary>
+        <p>Ce sont les entités de Brydge Group&#8239;: l'école, la société d'expertise en cybersécurité et l'incubateur. Brydge Group Maroc applique leurs méthodes à vos missions de conseil, de déploiement de solutions et de formation.</p>
+      </details>
+      <details class="faq-item" data-reveal style="--d:120ms">
+        <summary>Pour qui travaillez-vous&#8239;?</summary>
+        <p>Pour les entreprises et les institutions qui cherchent un conseil, une solution à déployer ou une formation pour leurs collaborateurs. Quelques lignes suffisent pour nous contacter.</p>
+      </details>
+      <details class="faq-item" data-reveal style="--d:180ms">
+        <summary>Comment démarre une collaboration&#8239;?</summary>
+        <p>Par un échange sur la question à traiter ou l'objectif à atteindre. Nous définissons ensuite avec vous le périmètre, le contenu et le format les plus adaptés à vos équipes.</p>
+      </details>
+      <details class="faq-item" data-reveal style="--d:240ms">
+        <summary>Comment recevoir une proposition&#8239;?</summary>
+        <p>Utilisez le formulaire de contact et choisissez l'objet de votre demande&#8239;: conseil, solution et intégration ou formation professionnelle. Nous revenons vers vous pour affiner le besoin avant de vous envoyer une proposition.</p>
+      </details>
+    </div>
+    <div class="entites-fin" data-reveal>
+      <a class="btn btn-navy" href="?objet=autre#contact" data-objet="autre">Poser une question</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SECTIONS À ACTIVER QUAND LE CONTENU RÉEL EXISTE =====================
+     Retirer les marques de commentaire et compléter. Ne jamais publier de contenu inventé.
+
+<section class="band-lav on-light cdc" id="equipe">
+  <div class="shell">
+    <span class="eyebrow"><span class="tri"></span>Vos interlocuteurs</span>
+    <h2 class="sec-title">Vos interlocuteurs à Casablanca</h2>
+    (Une carte par personne : photo, nom, fonction, contact. Uniquement avec son accord de publication.)
+  </div>
+</section>
+
+<section class="band-white on-light cdc" id="references">
+  <div class="shell">
+    <span class="eyebrow"><span class="tri"></span>Au Maroc</span>
+    <h2 class="sec-title">Partenaires, références et actualités</h2>
+    (Au moins deux éléments réels, autorisés ou datés.)
+  </div>
+</section>
+     ================================================================================== -->
 
 </div><!-- /.maison -->
 
@@ -2444,7 +2570,7 @@
     <div>
       <span class="pill-label" data-reveal>Contact</span>
       <h2 class="sec-title" data-reveal style="--d:80ms">Contacter Brydge Group au Maroc</h2>
-      <p class="sec-lead" data-reveal style="--d:120ms">Vous souhaitez faire le point sur un risque cyber, former vos collaborateurs aux usages de l'IA ou organiser une veille sur un marché&#8239;? Vous envisagez un cursus avec Estudech ou vous portez un projet entrepreneurial&#8239;? Dites-nous ce que vous cherchez à accomplir. Quelques lignes sur votre situation suffisent pour engager un premier échange.</p>
+      <p class="sec-lead" data-reveal style="--d:120ms">Vous souhaitez faire le point sur un risque cyber, former vos collaborateurs aux usages de l'IA ou organiser une veille sur un marché&#8239;? Écrivez-nous au nom de votre entreprise ou de votre institution pour une prestation de conseil, le déploiement d'une solution ou une formation professionnelle. Quelques lignes sur votre situation suffisent pour engager un premier échange.</p>
       <p class="sous-form" data-reveal style="--d:160ms">Vous représentez une école, une institution ou un réseau d'entrepreneurs&#8239;? <span data-lien-africa>Découvrez les possibilités de partenariat avec Brydge Group en Afrique.</span></p>
     </div>
 
@@ -2475,8 +2601,6 @@
               <option value="conseil">Prestation de conseil</option>
               <option value="solution">Solution et intégration</option>
               <option value="formation">Formation professionnelle</option>
-              <option value="cursus">Cursus Estudech</option>
-              <option value="incubation">Incubation et entrepreneuriat</option>
               <option value="partenariat">Partenariat</option>
               <option value="autre">Autre demande</option>
             </select>
@@ -2553,16 +2677,16 @@
     <div class="haut">
       <div class="marque-ftr">
         <div class="logo-ftr"><img src="../images/afrique/logo-brydge-group-blanc.webp" alt="Brydge Group" width="640" height="215" loading="lazy"><span class="territoire-ftr">Maroc</span></div>
-        <p>Brydge Group Maroc est une implantation de Brydge Group, qui réunit une école, des entreprises d'expertise et un incubateur entre l'Europe, l'Afrique et l'Amérique du Nord.</p>
+        <p>Brydge Group Maroc appartient à Brydge Group, qui associe une école, des entreprises d'expertise et un incubateur, de l'Europe à l'Afrique et à l'Amérique du Nord.</p>
         <a class="groupe-lien-ftr" href="https://brydge-group.com/" target="_blank" rel="noopener">Découvrir le groupe <span aria-hidden="true">↗</span><span class="sr"> (s'ouvre dans un nouvel onglet)</span></a>
       </div>
       <div>
         <h4>Nos offres</h4>
-        <ul><li><a href="#conseil">Conseil et prestations</a></li><li><a href="#solutions">Solutions et intégration</a></li><li><a href="#formations">Formations professionnelles</a></li><li><a href="#cursus">Cursus Estudech</a></li><li><a href="#incubation">Entrepreneuriat et incubation</a></li></ul>
+        <ul><li><a href="#conseil">Conseil et prestations</a></li><li><a href="#solutions">Solutions et intégration</a></li><li><a href="#formations">Formations professionnelles</a></li></ul>
       </div>
       <div>
         <h4>Brydge Group au Maroc</h4>
-        <ul><li><a href="#groupe">Qui sommes-nous</a></li><li><a href="#casablanca">Pourquoi Casablanca&#8239;?</a></li><li><a href="#offres">Nos offres</a></li><li><a href="#metiers">Nos trois métiers</a></li><li><a href="#contact">Contact</a></li></ul>
+        <ul><li><a href="#groupe">Qui sommes-nous</a></li><li><a href="#offres">Nos offres</a></li><li><a href="#metiers">Trois expertises, un projet</a></li><li><a href="#reseau">Le groupe</a></li><li><a href="#casablanca">Pourquoi Casablanca&#8239;?</a></li><li><a href="#faq">Questions fréquentes</a></li><li><a href="#contact">Contact</a></li></ul>
       </div>
       <div>
         <h4>Le groupe</h4>
@@ -2609,7 +2733,7 @@ window.SITE_MAROC = {
         liens.forEach(function (a) { a.classList.toggle('actif', a.getAttribute('href') === '#' + e.target.id); });
       });
     }, { rootMargin: '-45% 0px -50% 0px' });
-    ['top', 'groupe', 'casablanca', 'offres', 'metiers', 'contact'].forEach(function (id) { var s = document.getElementById(id); if (s) io.observe(s); });
+    ['top', 'groupe', 'offres', 'metiers', 'reseau', 'casablanca', 'faq', 'contact'].forEach(function (id) { var s = document.getElementById(id); if (s) io.observe(s); });
   }
 
   /* ---------- liens à activer à la publication ---------- */
@@ -2761,7 +2885,7 @@ window.SITE_MAROC = {
   }
 
   /* ---------- « Nos offres » : recouvrement de la section précédente, cartes empilées ---------- */
-  var kin = document.getElementById('casablanca');
+  var kin = null; /* « Pourquoi Casablanca ? » est désormais plus bas : plus de recouvrement */
   var offres = document.getElementById('offres');
   var cartesO = offres ? [].slice.call(offres.querySelectorAll('.projet')) : [];
   cartesO.forEach(function (c, i) { c.style.setProperty('--i', i); });
@@ -2792,8 +2916,9 @@ window.SITE_MAROC = {
 
 
   /* ---------- les trois entités : une carte monte, puis les deux autres sortent de derrière ---------- */
-  var arc = document.getElementById('eco-arc');
-  if (arc) {
+  ['eco-arc', 'eco-arc-2'].forEach(function (id) {
+    var arc = document.getElementById(id);
+    if (!arc) return;
     var lancer = function () { arc.classList.add('monte'); setTimeout(function () { arc.classList.add('ouvre'); }, reduit ? 0 : 850); };
     if (reduit || !('IntersectionObserver' in window)) lancer();
     else {
@@ -2802,7 +2927,7 @@ window.SITE_MAROC = {
       }, { threshold: 0.3 });
       ao.observe(arc);
     }
-  }
+  });
 
   /* une ancre ouverte directement : on se replace une fois la page chargée.
      Pas lors d'une actualisation : le navigateur garde alors l'endroit où l'on était. */
